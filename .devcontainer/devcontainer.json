@@ -1,0 +1,10 @@
+{
+  "name": "Jaewoong Lee website",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": {"label": "Website preview", "onAutoForward": "openBrowser"}
+  },
+  "postStartCommand": ["python3", ".devcontainer/start.py"],
+  "postAttachCommand": ["python3", ".devcontainer/start.py"]
+}
